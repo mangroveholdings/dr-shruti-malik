@@ -7,7 +7,7 @@ import info from "@utils/siteSettings/info.json";
 const heroFeatures = [
   {
     icon: <FaUserMd />,
-    title: "10+ Years of Expertise",
+    title: "13+ Years of Expertise",
     text: "Specialist endodontic care backed by experience.",
   },
   {

@@ -5,7 +5,7 @@ const whyUsCards = [
   {
     icon: <FaUserMd />,
     title: "Experience & Knowledge",
-    text: "10+ years of focused expertise in endodontics and complex root canal treatments.",
+    text: "13+ years of focused expertise in endodontics and complex root canal treatments.",
   },
   {
     icon: <FaShieldAlt />,

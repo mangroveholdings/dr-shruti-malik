@@ -1,13 +1,13 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FaCheck } from "react-icons/fa";
+import { FaCheck, FaMedal, FaHospital } from "react-icons/fa";
 import info from "@utils/siteSettings/info.json";
 import about from "@utils/siteSettings/about.json";
 
 const essentialCarePoints = [
   "BDS, MDS (Endodontics)",
-  "10+ Years of Experience",
+  "13+ Years of Experience",
   "Director & Head of Department",
   "Trusted by 5,000+ Patients",
 ];
@@ -50,16 +50,32 @@ const AboutSection: React.FC = () => (
             Director &amp; Head of Department &middot; Malik Radix Healthcare
             <br />
             <span>
-              Dentist &middot; Endodontist &middot; 10+ Years Experience
+              Dentist &middot; Endodontist &middot; 13+ Years Experience
             </span>
           </div>
           <p>
             A passionate Endodontist on a mission for perfect oral health. With
-            a BDS &amp; MDS (Endodontics) from Lucknow and a decade of
+            a BDS &amp; MDS (Endodontics) from Lucknow and 13+ years of
             experience treating thousands, she champions Community &amp; Family
             Dentistry at Radix Cosmo Dental &mdash; where the best equipment
             meets the most skilled hands.
           </p>
+          <div className="lg-credentials">
+            <div>
+              <FaMedal />
+              <span>
+                <strong>Gold Medalist</strong>
+                In the speciality of Endodontics
+              </span>
+            </div>
+            <div>
+              <FaHospital />
+              <span>
+                <strong>NABH-accredited hospital</strong>
+                Part of Malik Radix Healthcare
+              </span>
+            </div>
+          </div>
           <ul className="lg-essential-points">
             {essentialCarePoints.map((p) => (
               <li key={p}>

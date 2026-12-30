@@ -31,7 +31,7 @@ const treatments: Treatment[] = [
     keywords: "root canal treatment East Delhi, painless RCT Nirman Vihar, root canal specialist East Delhi, endodontic treatment Delhi, single sitting RCT",
     headline: "Painless Root Canal Treatment in East Delhi",
     subheadline: "Same-day relief from toothache with advanced rotary endodontics — performed by a specialist endodontist.",
-    overview: "Root canal treatment (RCT) removes infected or damaged pulp tissue from inside the tooth, relieves pain instantly, and saves the natural tooth from extraction. At Radix Cosmo Dental, Dr. Shruti Malik — an MDS Endodontist with 10+ years of experience — uses advanced rotary instruments and apex locators to complete the procedure with precision, often in a single sitting. Local anaesthesia ensures you feel no pain during treatment.",
+    overview: "Root canal treatment (RCT) removes infected or damaged pulp tissue from inside the tooth, relieves pain instantly, and saves the natural tooth from extraction. At Radix Cosmo Dental, Dr. Shruti Malik — an MDS Endodontist with 13+ years of experience — uses advanced rotary instruments and apex locators to complete the procedure with precision, often in a single sitting. Local anaesthesia ensures you feel no pain during treatment.",
     highlights: [
       { label: "Procedure Time",  value: "45–90 min" },
       { label: "Sittings",        value: "1–2" },
@@ -465,7 +465,7 @@ const treatments: Treatment[] = [
     highlights: [
       { label: "Digital Design",    value: "Preview before treatment" },
       { label: "Treatments",        value: "All under one roof" },
-      { label: "Specialist",        value: "10+ years experience" },
+      { label: "Specialist",        value: "13+ years experience" },
       { label: "Customised",        value: "For your face & smile" },
     ],
     benefits: [

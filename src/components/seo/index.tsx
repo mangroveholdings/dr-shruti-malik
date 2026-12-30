@@ -203,7 +203,7 @@ const jsonLd = {
       honorificPrefix: "Dr.",
       jobTitle: "Endodontist & Dentist",
       description:
-        "Dr. Shruti Malik is a BDS, MDS (Endodontics) specialist with 10+ years of experience, Head of Department at Radix Cosmo Dental, Nirman Vihar, East Delhi. Trusted by 5,000+ patients.",
+        "Dr. Shruti Malik is a BDS, MDS (Endodontics) specialist with 13+ years of experience, Head of Department at Radix Cosmo Dental, Nirman Vihar, East Delhi. Trusted by 5,000+ patients.",
       medicalSpecialty: "Endodontics",
       image: SHARE_IMAGE,
       url: "https://drshrutimalik.com",
@@ -218,6 +218,7 @@ const jsonLd = {
         addressCountry: "IN",
       },
       worksFor: { "@id": "https://drshrutimalik.com/#practice" },
+      award: "Gold Medal in Endodontics",
       alumniOf: "King George's Medical University, Lucknow",
       knowsAbout: [
         "Root Canal Treatment",
@@ -302,7 +303,7 @@ const jsonLd = {
           name: "Who is the best dentist in East Delhi?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Dr. Shruti Malik at Radix Cosmo Dental, Nirman Vihar, is widely regarded as one of the best dentists in East Delhi. A BDS, MDS Endodontics specialist with 10+ years of experience, she is trusted by 5,000+ patients from Preet Vihar, Laxmi Nagar, Mayur Vihar, and across East Delhi.",
+            text: "Dr. Shruti Malik at Radix Cosmo Dental, Nirman Vihar, is widely regarded as one of the best dentists in East Delhi. A BDS, MDS Endodontics specialist with 13+ years of experience, she is trusted by 5,000+ patients from Preet Vihar, Laxmi Nagar, Mayur Vihar, and across East Delhi.",
           },
         },
         {

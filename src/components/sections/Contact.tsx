@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaClock, FaStar, FaWhatsapp } from "react-icons/fa";
+import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaClock, FaStar, FaWhatsapp, FaSubway, FaParking } from "react-icons/fa";
 import info from "@utils/siteSettings/info.json";
 
 const ContactSection: React.FC = () => (
@@ -66,6 +66,23 @@ const ContactSection: React.FC = () => (
           <div className="lg-contact-strip-text">
             <strong>Email</strong>
             <Link href={`mailto:${info.contact.email}`}>{info.contact.email}</Link>
+          </div>
+        </div>
+      </div>
+
+      <div className="lg-directions">
+        <div className="lg-contact-strip-item">
+          <div className="lg-contact-strip-icon"><FaSubway /></div>
+          <div className="lg-contact-strip-text">
+            <strong>By Metro</strong>
+            <span>{info.directions.metro}</span>
+          </div>
+        </div>
+        <div className="lg-contact-strip-item">
+          <div className="lg-contact-strip-icon"><FaParking /></div>
+          <div className="lg-contact-strip-text">
+            <strong>Parking</strong>
+            <span>{info.directions.parking}</span>
           </div>
         </div>
       </div>

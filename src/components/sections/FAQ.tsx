@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "Do you accept insurance or cashless treatment?",
-    a: "We accept cash, card, and UPI payments. Please contact us directly to discuss insurance and cashless treatment options available at our clinic.",
+    a: "We accept cash, card, and UPI payments. Dental cover varies by policy, so please share your insurer or employer's name with us before your visit and we will confirm what applies.",
   },
   {
     q: "How long does professional teeth whitening take?",
@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "Who is the best dentist in East Delhi?",
-    a: "Dr. Shruti Malik at Radix Cosmo Dental, Nirman Vihar, is widely regarded as one of the best dentists in East Delhi. A BDS, MDS Endodontics specialist with 10+ years of experience, she is trusted by 5,000+ patients from Preet Vihar, Laxmi Nagar, Mayur Vihar, and across East Delhi.",
+    a: "Dr. Shruti Malik at Radix Cosmo Dental, Nirman Vihar, is widely regarded as one of the best dentists in East Delhi. A BDS, MDS Endodontics specialist with 13+ years of experience, she is trusted by 5,000+ patients from Preet Vihar, Laxmi Nagar, Mayur Vihar, and across East Delhi.",
   },
   {
     q: "How do I choose the right dental clinic in East Delhi?",

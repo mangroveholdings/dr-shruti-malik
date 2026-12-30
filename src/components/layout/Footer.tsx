@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { FaFacebookF, FaTwitter, FaLinkedinIn, FaInstagram } from "react-icons/fa";
 import info from "@utils/siteSettings/info.json";
+import areas from "@utils/siteSettings/areas";
 
 const socialIcons: Record<string, JSX.Element> = {
   facebook: <FaFacebookF />,
@@ -13,6 +14,18 @@ const socialIcons: Record<string, JSX.Element> = {
 const SiteFooter: React.FC = () => (
   <footer className="lg-footer">
     <div className="lg-container">
+      <div className="lg-footer-visit">
+        <p>
+          <strong>Nearest metro:</strong> {info.directions.metro}
+        </p>
+        <nav aria-label="Areas we serve">
+          {areas.map((a) => (
+            <Link key={a.slug} href={`/dentist/${a.slug}`}>
+              Dentist near {a.name}
+            </Link>
+          ))}
+        </nav>
+      </div>
       <div className="lg-footer-inner">
         <Link href="/" className="lg-logo">
           <span className="lg-logo-mark">S</span>

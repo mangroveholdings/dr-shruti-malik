@@ -2446,3 +2446,153 @@
   .lg-tx-highlights { grid-template-columns: repeat(2, 1fr); }
   .lg-tx-related-grid { grid-template-columns: 1fr; }
 }
+
+/* ============================================================
+   Video testimonials, first visit, hygiene, insurance, areas
+   ============================================================ */
+.lg-section-cta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+.lg-video-grid,
+.lg-root .lg-visit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.lg-video-card,
+.lg-visit-card {
+  border-radius: var(--lg-radius);
+  overflow: hidden;
+  background: rgba(15, 28, 52, 0.45);
+  border: 1px solid rgba(212, 184, 138, 0.12);
+}
+.lg-video-frame { position: relative; aspect-ratio: 16 / 9; background: var(--lg-bg-3); }
+.lg-video-frame iframe,
+.lg-video-frame button,
+.lg-video-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  padding: 0;
+}
+.lg-video-frame button { background: none; cursor: pointer; }
+.lg-video-frame button:focus-visible { outline: 2px solid var(--lg-amber-300); outline-offset: -2px; }
+.lg-video-frame img { object-fit: cover; }
+.lg-video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--lg-amber-500);
+  color: var(--lg-bg-1);
+  font-size: 18px;
+}
+.lg-video-body, .lg-visit-body { padding: 18px 20px 22px; }
+.lg-video-body span { font-size: 12.5px; color: var(--lg-amber-400); }
+.lg-root .lg-video-body h3,
+.lg-root .lg-visit-body h3 {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--lg-cream);
+  margin: 4px 0 0;
+}
+.lg-root .lg-visit-body p { font-size: 14px; color: var(--lg-cream-soft); margin-top: 8px; }
+.lg-visit-img { position: relative; aspect-ratio: 4 / 3; }
+.lg-visit-num {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--lg-amber-500);
+  color: var(--lg-bg-1);
+  font-weight: 700;
+}
+.lg-root .lg-hygiene-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.lg-credentials {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 22px 0;
+}
+.lg-credentials > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--lg-radius-sm);
+  background: rgba(212, 184, 138, 0.08);
+  border: 1px solid var(--lg-card-border-strong);
+}
+.lg-credentials svg { font-size: 22px; color: var(--lg-amber-400); }
+.lg-credentials span { font-size: 12.5px; line-height: 1.45; color: var(--lg-cream-soft); }
+.lg-credentials strong { display: block; font-size: 14px; color: var(--lg-cream); }
+.lg-partner-lists { display: grid; gap: 28px; }
+.lg-root .lg-partner-lists h3 { font-size: 17px; text-align: center; margin-bottom: 14px; }
+.lg-partner-lists ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.lg-partner-lists li {
+  padding: 10px 16px;
+  border-radius: var(--lg-radius-sm);
+  border: 1px solid var(--lg-card-border);
+  font-size: 14px;
+}
+.lg-directions { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 20px; }
+.lg-directions .lg-contact-strip-item:nth-child(n) .lg-contact-strip-text span { white-space: normal; }
+.lg-footer-visit {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding: 0 4px 18px;
+  font-size: 13px;
+  color: var(--lg-cream-soft);
+}
+.lg-footer-visit nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.lg-footer-visit a:hover { color: var(--lg-amber-300); }
+.lg-area-hero { max-width: 720px; margin-top: 28px; }
+.lg-root .lg-area-hero h1 { margin-bottom: 16px; }
+.lg-root .lg-area-hero p { margin-bottom: 28px; }
+.lg-root .lg-area-heading { font-size: 26px; color: var(--lg-cream); margin-bottom: 14px; }
+.lg-root .lg-area-text { font-size: 15px; color: var(--lg-cream-soft); line-height: 1.75; margin: 14px 0 20px; }
+.lg-area-faqs { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.lg-root .lg-area-faqs h3 { font-size: 18px; color: var(--lg-cream); margin-bottom: 8px; }
+.lg-area-faqs p { font-size: 14.5px; color: var(--lg-cream-soft); }
+@media (max-width: 900px) {
+  .lg-video-grid,
+  .lg-root .lg-visit-grid { grid-template-columns: 1fr; }
+  .lg-root .lg-hygiene-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .lg-root .lg-hygiene-grid,
+  .lg-credentials,
+  .lg-directions,
+  .lg-area-faqs { grid-template-columns: 1fr; }
+}

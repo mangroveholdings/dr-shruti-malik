@@ -53,5 +53,9 @@
     "email": "shruti.malik@themangrove.com",
     "phn": "1800-120-5457",
     "whatsappPhn": "919811550650"
+  },
+  "directions": {
+    "metro": "Nirman Vihar station (Blue Line), Gate 4",
+    "parking": "Driving? Call us before you leave and we will guide you on nearby parking."
   }
 }
