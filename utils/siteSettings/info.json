@@ -49,7 +49,10 @@
   ],
   "contact": {
     "address": "Malik Radix Healthcare, C/217 - C/218, Nirman Vihar, Vikas Marg, Delhi 110092",
-    "addressLink": "https://goo.gl/maps/o8GwkU9HGpETQ5en7",
+    "addressLink": "https://www.google.com/maps?cid=1710982264606620110",
+    "directionsLink": "https://www.google.com/maps/dir/?api=1&destination=Dr.+Shruti+Malik+Radix+Healthcare+Nirman+Vihar&destination_place_id=ChIJg6Z34FX7DDkRzvne8k2hvhc",
+    "reviewsLink": "https://www.google.com/maps?cid=1710982264606620110",
+    "writeReviewLink": "https://search.google.com/local/writereview?placeid=ChIJg6Z34FX7DDkRzvne8k2hvhc",
     "email": "shruti.malik@themangrove.com",
     "phn": "1800-120-5457",
     "whatsappPhn": "919811550650"

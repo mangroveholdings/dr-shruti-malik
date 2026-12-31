@@ -105,7 +105,7 @@ const HomeNav: React.FC = () => {
               <FaPhoneAlt /> Call Us
             </a>
             <a
-              href={info.contact.addressLink}
+              href={info.contact.directionsLink}
               target="_blank"
               rel="noopener noreferrer"
               className="lg-drawer-action-btn"

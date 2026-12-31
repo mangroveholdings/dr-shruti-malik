@@ -13,6 +13,8 @@ import FAQ from "@/components/sections/FAQ";
 import SmileGallery from "@/components/sections/SmileGallery";
 import FirstVisit from "@/components/sections/FirstVisit";
 import Hygiene from "@/components/sections/Hygiene";
+import Panels from "@/components/sections/Panels";
+import Equipment from "@/components/sections/Equipment";
 import Insurance from "@/components/sections/Insurance";
 import VideoTestimonials from "@/components/sections/VideoTestimonials";
 import EmergencyBanner from "@/components/sections/EmergencyBanner";
@@ -37,12 +39,14 @@ export default function Home() {
       <FirstVisit />
       <Clinic />
       <Chambers />
+      <Equipment />
       <Hygiene />
       <Team />
       <Media />
       <VideoTestimonials />
       <Testimonials />
       <SmileGallery />
+      <Panels />
       <Insurance />
       <FAQ />
       <EmergencyBanner />

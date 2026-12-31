@@ -3,7 +3,8 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
-import { FaStar, FaGoogle } from "react-icons/fa";
+import { FaStar, FaGoogle, FaPen } from "react-icons/fa";
+import info from "@utils/siteSettings/info.json";
 import testimonials from "@utils/siteSettings/testimonial.json";
 
 const avatarColors = [
@@ -93,12 +94,20 @@ const TestimonialsSection: React.FC = () => (
       {/* CTA */}
       <div className="lg-reviews-cta">
         <a
-          href="https://www.google.com/search?q=Radix+Healthcare+Dr+Shruti+Malik+reviews"
+          href={info.contact.reviewsLink}
           target="_blank"
           rel="noopener noreferrer"
           className="lg-btn lg-btn-ghost"
         >
-          <FaGoogle style={{ color: "#4285F4" }} /> View All Reviews on Google
+          <FaGoogle style={{ color: "#4285F4" }} /> Read Google Reviews
+        </a>
+        <a
+          href={info.contact.writeReviewLink}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="lg-btn lg-btn-primary"
+        >
+          <FaPen /> Leave a Review
         </a>
       </div>
 

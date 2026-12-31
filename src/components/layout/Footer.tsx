@@ -40,6 +40,10 @@ const SiteFooter: React.FC = () => (
         <div className="lg-footer-copy">
           &copy; {new Date().getFullYear()} Dr. {info.name} &middot; Radix Healthcare. All
           rights reserved.
+          <span className="lg-footer-legal">
+            <Link href="/privacy-policy">Privacy Policy</Link>
+            <Link href="/medical-disclaimer">Medical Disclaimer</Link>
+          </span>
         </div>
 
         <div className="lg-footer-social">

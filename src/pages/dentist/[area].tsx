@@ -91,7 +91,7 @@ export default function AreaPage({ area, popular }: Props) {
               </ol>
               <p className="lg-area-text">{area.road} {info.directions.parking}</p>
               <a
-                href={info.contact.addressLink}
+                href={info.contact.directionsLink}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="lg-btn lg-btn-ghost"

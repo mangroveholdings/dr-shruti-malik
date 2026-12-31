@@ -1109,6 +1109,8 @@
 /* CTA */
 .lg-reviews-cta {
   display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
   justify-content: center;
   margin-top: 36px;
 }
@@ -1712,38 +1714,56 @@
 /* ============================================================
    WhatsApp Floating Action Button
    ============================================================ */
-.lg-whatsapp-fab {
+.lg-action-bar {
   position: fixed;
-  bottom: 28px;
-  right: 28px;
+  right: 20px;
+  bottom: 24px;
   z-index: 40;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 13px 20px;
-  border-radius: 999px;
-  background: #25d366;
-  color: #fff;
-  font-size: 22px;
-  font-weight: 600;
-  box-shadow: 0 6px 24px rgba(37, 211, 102, 0.45);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-  text-decoration: none;
-}
-.lg-whatsapp-fab:hover {
-  transform: translateY(-3px) scale(1.04);
-  box-shadow: 0 12px 32px rgba(37, 211, 102, 0.55);
-  color: #fff;
-}
-.lg-whatsapp-fab-label {
-  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px;
+  border-radius: 18px;
+  background: #091529;
+  border: 1px solid rgba(212, 184, 138, 0.28);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
   font-family: 'Inter', sans-serif;
-  font-weight: 600;
-  letter-spacing: 0.01em;
 }
-@media (max-width: 640px) {
-  .lg-whatsapp-fab-label { display: none; }
-  .lg-whatsapp-fab { padding: 14px; }
+.lg-action-bar a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 74px;
+  min-height: 54px;
+  padding: 8px 6px;
+  border-radius: 13px;
+  color: #f5ecd9;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+.lg-action-bar a:hover { background: rgba(212, 184, 138, 0.14); }
+.lg-action-bar a:focus-visible { outline: 2px solid #ebd6ae; outline-offset: -2px; }
+.lg-action-bar svg { width: 18px; height: 18px; fill: currentColor; }
+.lg-action-bar .is-book { background: #d4b88a; color: #091529; }
+.lg-action-bar .is-book:hover { background: #ebd6ae; }
+.lg-action-bar .is-whatsapp svg { color: #25d366; }
+@media (max-width: 768px) {
+  .lg-action-bar {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    flex-direction: row;
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    border-width: 1px 0 0;
+    border-radius: 0;
+  }
+  .lg-action-bar a { flex: 1; min-width: 0; }
+  .lg-root { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
 }
 
 /* ============================================================
@@ -2595,4 +2615,39 @@
   .lg-credentials,
   .lg-directions,
   .lg-area-faqs { grid-template-columns: 1fr; }
+}
+
+/* Hero profile, legal pages */
+.lg-hero-profile { margin: 22px 0 18px; }
+.lg-hero-profile-name { display: block; font-size: 22px; font-weight: 700; color: var(--lg-cream); }
+.lg-hero-profile ul { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.lg-hero-profile li {
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--lg-card-border-strong);
+  background: rgba(212, 184, 138, 0.1);
+  color: var(--lg-amber-300);
+  font-size: 13.5px;
+  font-weight: 700;
+}
+.lg-root a.lg-text-link { color: var(--lg-amber-300); text-decoration: underline; text-underline-offset: 3px; }
+.lg-footer-legal { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 6px; }
+.lg-root .lg-footer-legal a { color: var(--lg-cream-soft); text-decoration: underline; text-underline-offset: 3px; }
+.lg-legal { max-width: 740px; margin-top: 28px; font-size: 16px; line-height: 1.75; color: var(--lg-cream-soft); }
+.lg-root .lg-legal h1 { font-size: clamp(34px, 5vw, 48px); }
+.lg-root .lg-legal h2 { font-size: 24px; margin: 36px 0 12px; }
+.lg-root .lg-legal p { margin: 0 0 14px; }
+.lg-root .lg-legal ul { list-style: disc; padding-left: 22px; margin-bottom: 14px; }
+.lg-root .lg-legal li { margin-bottom: 8px; list-style: disc; }
+.lg-legal strong { color: var(--lg-cream); }
+.lg-root .lg-legal a { color: var(--lg-amber-300); text-decoration: underline; text-underline-offset: 3px; }
+.lg-root .lg-legal-date { font-size: 14px; margin-top: 12px; }
+
+/* The full menu needs about 1140px; use the drawer below that. */
+@media (max-width: 1140px) {
+  .lg-nav-menu, .lg-nav-cta { display: none; }
+  .lg-mobile-toggle { display: inline-flex; }
+}
+@media (max-width: 768px) {
+  .lg-footer-legal { justify-content: center; }
 }

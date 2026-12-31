@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FaPhoneAlt, FaUserMd, FaMicroscope, FaHeart } from "react-icons/fa";
+import { FaMapMarkerAlt, FaPhoneAlt, FaUserMd, FaMicroscope, FaHeart } from "react-icons/fa";
 import info from "@utils/siteSettings/info.json";
 
 const heroFeatures = [
@@ -34,6 +34,14 @@ const HomeHero: React.FC = () => (
             <br />
             <em>Dentistry</em>
           </h1>
+          <div className="lg-hero-profile">
+            <strong className="lg-hero-profile-name">Dr. Shruti Malik</strong>
+            <ul>
+              <li>BDS, MDS (Endodontics)</li>
+              <li>Gold Medalist</li>
+              <li>13+ Years of Clinical Experience</li>
+            </ul>
+          </div>
           <p className="lg-hero-desc">
             Advanced care. Gentle approach. Delivering beautiful, healthy smiles
             with expertise you can trust.
@@ -48,6 +56,14 @@ const HomeHero: React.FC = () => (
             >
               <FaPhoneAlt size={11} /> {info.contact.phn}
             </Link>
+            <a
+              href={info.contact.directionsLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="lg-btn lg-btn-dark"
+            >
+              <FaMapMarkerAlt size={12} /> Get Directions
+            </a>
           </div>
         </div>
 

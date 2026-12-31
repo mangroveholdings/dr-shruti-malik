@@ -109,7 +109,7 @@ const ContactSection: React.FC = () => (
           </div>
           <div className="lg-map-overlay-actions">
             <Link
-              href={info.contact.addressLink}
+              href={info.contact.directionsLink}
               target="_blank"
               rel="noopener noreferrer"
               className="lg-btn lg-btn-primary"
